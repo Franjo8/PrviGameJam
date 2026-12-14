@@ -1,0 +1,36 @@
+[2026-12-14T09:53:52.099Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.9f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 30804 --ipc-path Unity-Upm-30804 -l 2 --log-file C:\\Users\\Korisnik\\Documents\\GitHub\\PrviGameJam/Logs/upm.log
+[2026-12-14T09:53:52.115Z][INFO] IPC server started (IPC path=Unity-Upm-30804).
+[2026-12-14T09:53:52.115Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-30804.
+[2026-12-14T09:53:55.233Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:53:55.319Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-14T09:53:55.326Z][INFO] project:list-packages --> 200 (93 ms)
+[2026-12-14T09:53:55.329Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:53:55.332Z][INFO] config:project:get-registries --> 200 (13 ms)
+[2026-12-14T09:53:55.373Z][INFO] project:list-packages --> 200 (44 ms)
+[2026-12-14T09:53:55.427Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-12-14T09:53:55.434Z][INFO] project:update-dependencies --> 200 (8 ms)
+[2026-12-14T09:53:55.468Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-12-14T09:54:03.601Z][INFO] project:resolve-packages --> 200 (8133 ms)
+[2026-12-14T09:54:27.685Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:54:27.712Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:54:27.794Z][INFO] project:list-packages --> 200 (109 ms)
+[2026-12-14T09:54:27.824Z][INFO] project:list-packages --> 200 (112 ms)
+[2026-12-14T09:54:27.935Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-14T09:54:27.938Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-12-14T09:54:29.805Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:54:29.886Z][INFO] project:list-packages --> 200 (81 ms)
+[2026-12-14T09:54:31.434Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:54:31.494Z][INFO] project:list-packages --> 200 (60 ms)
+[2026-12-14T09:54:32.557Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-14T09:54:33.579Z][INFO] project:list-packages --> 200 (1022 ms)
